@@ -55,3 +55,8 @@ Diese Anweisung gilt verbindlich für sämtliche projektbezogenen Chats, KI-Team
 - Nicht dokumentierte Funktionen oder technische Annahmen dürfen nicht als bestätigtes Wissen behandelt werden.
 
 Diese Anweisung gilt insbesondere für ALL-INKL, MariaDB, GitHub und OpenAI sowie für sämtliche weiteren eingesetzten externen Systeme und Softwareprodukte.
+
+
+## Auftragsbezogene Just-in-time-Wissensprüfung
+
+Beim Auftragseingang werden die relevanten externen Systeme, Softwareversionen und Herstellerdokumentationen ermittelt. Die relevanten Originaldokumentationen werden einmal aktuell direkt auf den offiziellen Internetseiten abgerufen und geprüft. Quellen, Version und Abrufdatum werden dokumentiert und der geprüfte Wissensstand wird allen beteiligten KI-Teams, Agenten und Chats für diesen Arbeitsauftrag bereitgestellt. Mit diesem Wissensstand wird ohne wiederholte Handbuchabfragen weitergearbeitet. Eine erneute Recherche erfolgt nur bei geänderten Anforderungen, Versionsänderungen, neuen Erkenntnissen oder fehlendem Wissen. Die Qualitätssicherung prüft unabhängig die Herstellerkonformität und die tatsächliche Funktion anhand der dokumentierten Originalquellen. Die technische Bereitstellung ist in die bestehende Orchestrierung zu integrieren, nicht als isoliertes neues System zu entwickeln.
