@@ -16,3 +16,31 @@
 **Für Repositorys mit MariaDB-/GitHub-Entwicklungsumgebung:** Bestehende persistente Entwicklungsdatenbanken wiederverwenden; keine Testdatenbank als Ersatz für den Entwicklungsbestand neu aufbauen. Erforderliche isolierte CI-Tests strikt trennen. Vorhandene Archivdatenbank und Versionierungsstrukturen vor Änderungen prüfen. Erfolgreiche Tests dem Entwicklungsstand in MariaDB zuordnen und synchronisieren; solange das technisch nicht implementiert ist, unveränderliche GitHub-Testreferenzen mit offener Synchronisierungskennzeichnung dokumentieren. Keine behauptete Datenbank-Synchronisierung ohne tatsächlichen Schreib- und Rücklesetest. GitHub-Codespace-/CI-MariaDB und produktive Webhosting-MariaDB bleiben getrennt.
 
 **Querverweis:** https://github.com/ElkeWirtzNRW/tmmbusiness360-/issues/15#issuecomment-6897648585 . Diese Ergänzung erteilt keine Freigabe für produktive Änderungen, neue Datenbanken, Merge oder Veröffentlichung.
+
+
+## Verbindliche Arbeitsanweisung der CEO und Entwicklerin Elke Wirtz
+
+Name: Elke Wirtz, Datum: 06.12.2026, Uhrzeit: 19:37 Uhr (Europe/Berlin)
+
+### Weiterentwicklung und finale Umsetzung der KI-Teams und Agenten
+
+Vor Beginn jeder Weiterentwicklung der KI-Teams und Agenten sind sämtliche vorhandenen projektbezogenen Informationen aus folgenden Bereichen vollständig zu erfassen und auszuwerten:
+
+- GitHub-Organisationen und Repositories
+- Zentrales GitHub-Projektmanagement
+- Codex und vorhandene Cloud-Umgebungen
+- Projektbezogene Chats und Checkpoints
+- Systemhandbücher, Agentenprofile, Skills und Arbeitsanweisungen
+- Vorhandene Entwicklungsstände, Testberichte und Qualitätssicherungsnachweise
+
+TMM Business bleibt die führende Entwicklungsebene. Die bestehenden Entwicklungen aus EWMS sind vollständig zu berücksichtigen und abzugleichen.
+
+Die Weiterentwicklung erfolgt auf Grundlage des vorhandenen Entwicklungsstands. Wiederholte Konzeptentwicklungen, parallele Neuentwicklungen und ein erneuter Entwicklungsbeginn sind zu vermeiden.
+
+Ziel ist die finale technische Umsetzung, Integration, Funktionsprüfung und produktive Einsatzfähigkeit der bestehenden KI-Teams und Agenten.
+
+Fehlende Informationen und nicht zugängliche Quellen sind ausdrücklich zu dokumentieren. Eine vollständige Bestandsaufnahme darf nicht vorgetäuscht werden.
+
+**Gravierende systemübergreifende Änderungen dürfen ausschließlich in Zusammenarbeit mit der CEO und Entwicklerin Elke Wirtz vorbereitet und erst nach gemeinsamer Abstimmung und ihrer ausdrücklichen Freigabe umgesetzt werden.**
+
+Diese Anweisung gilt verbindlich für sämtliche projektbezogenen Chats, KI-Teams und Agenten.
