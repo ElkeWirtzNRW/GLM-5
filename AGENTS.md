@@ -44,3 +44,14 @@ Fehlende Informationen und nicht zugängliche Quellen sind ausdrücklich zu doku
 **Gravierende systemübergreifende Änderungen dürfen ausschließlich in Zusammenarbeit mit der CEO und Entwicklerin Elke Wirtz vorbereitet und erst nach gemeinsamer Abstimmung und ihrer ausdrücklichen Freigabe umgesetzt werden.**
 
 Diese Anweisung gilt verbindlich für sämtliche projektbezogenen Chats, KI-Teams und Agenten.
+
+
+## Verbindliche Nutzung offizieller Herstellerdokumentationen
+
+- Die offiziellen Handbücher und technischen Dokumentationen der eingesetzten Anbieter sind als maßgebliche Wissensquellen für sämtliche KI-Teams und Agenten bereitzustellen.
+- Entwicklungen, Konfigurationen und Schnittstellen sind vor ihrer Umsetzung anhand dieser Originalquellen zu prüfen.
+- Die Qualitätssicherung muss unabhängig verifizieren, dass die Umsetzung den dokumentierten Herstellervorgaben entspricht und die Funktionstests erfolgreich durchgeführt wurden.
+- Die verwendeten Originalquellen, Dokumentationsstände und Prüfergebnisse sind nachvollziehbar zu dokumentieren.
+- Nicht dokumentierte Funktionen oder technische Annahmen dürfen nicht als bestätigtes Wissen behandelt werden.
+
+Diese Anweisung gilt insbesondere für ALL-INKL, MariaDB, GitHub und OpenAI sowie für sämtliche weiteren eingesetzten externen Systeme und Softwareprodukte.
